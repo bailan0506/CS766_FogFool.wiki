@@ -1,5 +1,3 @@
-# Introduction
-
 Some small adversarial perturbation has been shown to lead to image misclassification by deep neural networks (DNN) with high probability. Such adversarial perturbation can be significant threat or be utilized to make benefits. For example, a subtle marking on a persons face does not make a difference for human experts to recognize a person, but may result in mis-recognition of a machine recognition system built on top of DNN.
 
 <div  align="center">    
