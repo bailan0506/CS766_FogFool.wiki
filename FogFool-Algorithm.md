@@ -9,5 +9,5 @@
 </div>
 
 <div  align="center">    
-<img src="https://github.com/bailan0506/CS766_FogFool/blob/master/img_resource/adv_fogfool.png?raw=true" alt="FogFool Algorithm " title="FogFool Algorithm " width="400" /><br />
+<img src="https://github.com/bailan0506/CS766_FogFool/blob/master/img_resource/adv_fogfool.png?raw=true" alt="Adv FogFool Algorithm " title="Adv FogFool Algorithm " width="400" /><br />
 </div>
