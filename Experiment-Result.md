@@ -1,5 +1,3 @@
-# Experiment Result
-
 We test the 3 Fool Algorithms on CloudLab Clemson System c8220 with Two Intel E5-2660 v2 10-core CPUs at 2.20 GHz and 256GB ECC Memory.
 
 
