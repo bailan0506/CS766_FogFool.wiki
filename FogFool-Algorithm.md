@@ -21,3 +21,6 @@ The elementary fogfool algorithms works as shown in the Figure above. It is form
 </div>
 
 Although the fogfool algorithms works, it fails to capture that the noise should be small. Thus, we propose the advanced fogfool algorithm to capture that information. As shown in the figure above, the main difference is that we add an extra regularization term which forces the noise to be close to 1. When the coefficient before the regularization term goes to infinity, r is forced to 0. It is important to pick up a good regularization coefficient. To avoid too many parameter tuning, we use the Nestrov's Accelerated Gradient Descent algorithm to solve the optimization problem. Note that here the stepsize is not required to tune at all, and all that is needed is to tune the regularization term, which is tractable. 
+
+
+[Code](https://github.com/bailan0506/CS766_FogFool/blob/master/FoolCode.zip)
