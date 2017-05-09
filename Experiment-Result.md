@@ -1,10 +1,11 @@
 # Experiment Result
 
+We test the 3 Fool Algorithms on CloudLab Clemson System c8220 with Two Intel E5-2660 v2 10-core CPUs at 2.20 GHz and 256GB ECC Memory.
+
+
 <div  align="center">    
 <img src="https://github.com/bailan0506/CS766_FogFool/blob/master/img_resource/result.png?raw=true" alt="An example of DNN fooled by adversarial image" title="An example of DNN fooled by adversarial image" width="500" /><br />
 </div>
-
-We test the 3 Fool Algorithms on 
 
 Here is an example of the implementation of DeepFool, FogFool and Advanced FogFool on the same image. All of the output images are conceptually the same as the original one, and the two FogFool algorithms significantly improve run time and relative perturbation error.
 
