@@ -9,3 +9,12 @@ In the above figure, Alexnet(A well-known DNN for image classification, pre-trai
 We studied the problem of finding adversarial perturbations in DNN. More precisely, given a trained DNN for
 classifying images, and an image _img_, can we find a small noise _x_, such that the label of _img+x_ given by the DNN is different from that of _img_? We aimed at doing this efficiently and effectively for different images and noise, and proposed Algorithm **FogFool**. This is inspired by the recent work called Deep fool.
 
+Our work is divided into following parts:
+* [DeepFool and Motivation](https://github.com/bailan0506/CS766_FogFool/wiki/DeepFool-And-Motivation)
+
+* [FogFool Algorithm](https://github.com/bailan0506/CS766_FogFool/wiki/FogFool-Algorithm)
+
+* [Experiment Result](https://github.com/bailan0506/CS766_FogFool/wiki/Experiment-Result)
+
+* [Conclusion and Future Work](https://)
+  
